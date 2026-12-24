@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>風尚市集 Fashion Life</title>
+<meta name="description" content="風尚市集聖誕跨年檔，新光三越台南西門店 6F 旭集正前方，2026/12/12 到 2027/1/3。原創設計、手作與生活選物。品牌擺攤請加 LINE @336zysyr。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="s1-base.css">
+<style>
+.ph{position:fixed;overflow:hidden;transition:border-radius .5s;background:var(--lemon)}.ph:hover{border-radius:0!important}
+.ph span{position:absolute;right:0;top:0;background:#fff;padding:3px 10px;font-weight:700;font-size:13px}
+.panel{position:fixed;background:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.top .logo{height:92px}
+.tabs{display:flex;background:var(--ink);border-radius:0 24px 24px 24px;padding:4px}.tabs button{min-height:44px;padding:0 18px;color:#fff;font-weight:900;border-radius:0 20px 20px 20px}.tabs [aria-selected=true]{background:var(--lemon);color:var(--ink)}
+h1{font-weight:900;line-height:1.1;font-size:clamp(34px,min(5vw,9.4vh),82px);text-wrap:balance}
+.lead{font-weight:700;font-size:clamp(15px,2.5vh,21px)}
+.nums{display:flex;gap:clamp(14px,2.4vw,36px)}.nums b{display:block;font-size:clamp(34px,7.6vh,64px);line-height:1;font-weight:900}.nums span{font-weight:700;font-size:14px}.nums .hot{color:var(--red)}
+.act{display:flex;flex-wrap:wrap;gap:10px}
+.view[hidden]{display:none}.view{display:flex;flex-direction:column;gap:clamp(10px,2.2vh,22px)}
+.tk{display:flex;align-items:center;gap:16px}.tt b{display:block;font-weight:900;font-size:clamp(21px,3.3vh,28px);line-height:1.15;white-space:nowrap}.tt small{display:block;font-weight:700;font-size:14px;line-height:1.3;white-space:nowrap}.dt{flex:1;display:grid;grid-template-columns:repeat(12,1fr);gap:4px}.dt i{aspect-ratio:1;max-height:16px;justify-self:center;width:100%;max-width:16px}.ar{flex:none;width:48px;height:48px;display:grid;place-items:center}.ar::after{content:"";width:13px;height:13px;border:solid currentColor;border-width:4px 4px 0 0;transform:translateX(-3px) rotate(45deg)}.tk{flex:1;background:var(--lemon);border-radius:0 32px 32px 32px;padding:10px 12px 10px 20px;transition:border-radius .3s}.tk:hover{border-radius:32px 32px 32px 0}.dt i{background:var(--red);border-radius:0 100% 0 0}.dt .p{background:rgba(42,30,69,.24)}.dt .n{border-radius:50%;background:var(--ink)}.ar{background:var(--ink);color:#fff;border-radius:50%}.foot{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;font-size:14px}.foot #fb{text-decoration:underline;text-underline-offset:4px;padding:12px 0;flex:none}
+dialog{border:0;padding:0;background:#000;height:min(92dvh,900px);aspect-ratio:9/16;max-width:94vw;border-radius:0 28px 28px 28px;overflow:hidden}dialog::backdrop{background:rgba(42,30,69,.8)}dialog video{width:100%;height:100%;display:block}dialog button{position:absolute;right:8px;top:8px;z-index:2;background:#fff;min-width:48px;min-height:44px;font-weight:900;border-radius:0 14px 14px 14px}
+@media(max-width:700px) and (orientation:portrait){h1{font-size:clamp(31px,min(9.4vw,5.4vh),44px)}.top .logo{height:62px}.tabs button{padding:0 13px}.act .btn{flex:1;padding:0 8px}.nums b{font-size:clamp(30px,5.4vh,44px)}.foot{font-size:13px;gap:10px}.tk{padding:8px 8px 8px 14px;gap:10px}.tt small{display:none}.dt{gap:3px}.ar{width:42px;height:42px}.chips button{min-height:34px;padding:0 10px;font-size:13px}.view{gap:clamp(8px,1.5vh,16px)}.panel{gap:8px}}
+@media(max-height:500px){h1{font-size:clamp(23px,8vh,34px)}.top .logo{height:50px}.nums b{font-size:28px}.tabs button{min-height:36px}.btn{min-height:42px;padding:0 14px}.view{gap:7px}.lead{font-size:14px}.panel{gap:6px}.chips button{min-height:30px;font-size:12.5px;padding:0 9px}.chips{gap:5px}input{min-height:38px}.foot{font-size:12.5px}.tk{padding:5px 6px 5px 14px}.tt b{font-size:19px}.tt small{font-size:12.5px}.dt i{max-width:12px}.ar{width:36px;height:36px}.foot #fb{padding:6px 0}#v-join .lead{display:none}.nums span{font-size:12.5px}}
+</style></head><body>
+<svg id="cloth" aria-hidden="true"></svg>
+<div id="photos"></div>
+<main class="panel">
+ <div class="top"><img class="logo" src="logo.png" alt="Fashion Life 風尚市集">
+  <div class="tabs" role="tablist"><button role="tab" id="t-shop" aria-selected="true">我想逛</button><button role="tab" id="t-join" aria-selected="false">我想擺攤</button></div></div>
+ <section class="view" id="v-shop"><h1><span class="nb">等旭集的時候，</span><span class="nb">來挑一份禮物</span></h1>
+  <p class="lead">新光三越台南西門店 6F，旭集正前方。手作、設計和生活小物，走幾步就到。</p>
+  <div class="nums"><div class="hot"><b id="left">–</b><span id="leftT">天後結束</span></div><div><b>6F</b><span>旭集正前方</span></div><div><b>1/3</b><span>最後一天</span></div></div>
+  <div class="act"><a class="btn r" id="go" target="_blank" rel="noopener">帶我去</a><a class="btn b" id="cal" target="_blank" rel="noopener">加進行事曆</a><button class="btn b" id="film">看影片</button></div></section>
+ <section class="view" id="v-join" hidden><h1><span class="nb">東西你做，</span><span class="nb">銷售交給我們</span></h1>
+  <p class="lead">有專人銷售，不用自己顧攤。選好類型，問下一檔。</p>
+  <input id="brand" maxlength="30" aria-label="品牌名稱" placeholder="你的品牌叫什麼？"><div class="chips" id="kinds" aria-label="商品類型"></div>
+  <div class="act"><button class="btn r" id="cp">複製訊息</button><a class="btn b" id="ln" target="_blank" rel="noopener">打開 LINE</a></div></section>
+ <div class="foot"><a class="tk" href="s1-track.html#p1-2" aria-label="檔期追蹤：哪天去、怎麼擺攤、下一檔"><span class="tt"><b>檔期追蹤</b><small>哪天去、怎麼擺攤、下一檔</small></span><span class="dt" id="dt" aria-hidden="true"></span><i class="ar" aria-hidden="true"></i></a><a id="fb" target="_blank" rel="noopener">粉絲專頁</a></div>
+</main>
+<dialog id="dlg"><button id="x">關閉</button><video id="vid" src="s1-film.mp4" controls playsinline preload="none"></video></dialog>
+<div class="toast" role="status"></div>
+<script src="s1-data.js"></script>
+<script>{
+const $=s=>document.querySelector(s),svg=$('#cloth'),panel=$('.panel');
+/* 照片和白底都貼齊桌布的格子：[圖,欄,列,寬,高,圓角,連結,說明] */
+const L={wide:{n:12,p:[0,.5,6.5,99],ph:[['market',7,0,5,3,'0 0 0 var(--s)','p1-3','往年現場'],['bunny',7,3,2,2,'50%','p1-3','手作髮飾'],['stone',10,3,2,2,'0 100% 0 0','p1-3','天然石'],['felt',9,4,1,2,'0','p1-3',''],['candy',10,5,2,2,'100% 0 0 0','p3-1','']]},
+ tall:{n:5,p:[0,2.6,5,99],ph:[['market',0,0,5,3,'0','p1-3','往年現場']]},low:{n:12,p:[0,0,8,99],ph:[['market',8,0,4,2,'0 0 0 var(--s)','p1-3','往年現場'],['bunny',8,2,2,2,'50%','p1-3',''],['stone',10,3,2,2,'100% 0 0 0','p1-3','']]}};
+function lay(){const W=innerWidth,H=innerHeight,m=H<=500?'low':W<900&&H>W?'tall':'wide',c=L[m];let s=W/c.n;if(m==='wide')s=Math.max(s,H/7);
+ cloth(svg,s,m==='tall'?5:9);document.body.style.setProperty('--s',s+'px');
+ const [x,y,w]=c.p,mt=m==='wide',P=mt?Math.min(s*.42,48):m==='tall'?18:14;let t=y*s,hh=H-t;if(mt){t=Math.min(s*.5,H*.07);hh=H-2*t}
+ if(m==='tall'){t=Math.max(110,Math.min(H-520,s*3));hh=H-t}
+ panel.style.cssText=`left:${mt?t:0}px;top:${t}px;width:${w*s-(mt?t:0)}px;height:${hh}px;padding:${P}px`;
+ $('#photos').innerHTML=c.ph.map(p=>`<a class="ph" href="s1-track.html#${p[6]}" aria-label="${p[7]||'看照片'}" style="left:${p[1]*s}px;top:${p[2]*s}px;width:${p[3]*s}px;height:${p[4]*s}px;border-radius:${p[5]}">${pic(p[0],p[7])}${p[7]&&p[5]!=='50%'?`<span>${p[7]}</span>`:''}</a>`).join('')}
+lay();addEventListener('resize',lay);
+svg.addEventListener('pointerdown',e=>{const g=e.target.closest('g');if(g)turn(g.querySelector('.q'))});
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{const q=svg.querySelectorAll('.q');if(q.length&&!document.hidden)for(let i=0;i<3;i++)turn(q[Math.random()*q.length|0])},900);
+$('#left').textContent=STATE==='on'?LEFT:STATE==='before'?1-DAYNO:'✓';$('#leftT').textContent=STATE==='on'?(LEFT===1?'天，今天最後':'天可以逛'):STATE==='before'?'天後開始':'這檔結束了';
+$('#dt').innerHTML=Array.from({length:23},(_,i)=>`<i class="${i<DAYNO-1?'p':i===DAYNO-1?'n':''}"></i>`).join('');
+$('#go').href=MAP;$('#cal').href=CAL;$('#ln').href=LINE;$('#fb').href=FB;
+const K=[];$('#kinds').innerHTML=KINDS.map(k=>`<button aria-pressed="false">${k}</button>`).join('');
+$('#kinds').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.textContent,i=K.indexOf(k);i<0?K.push(k):K.splice(i,1);b.setAttribute('aria-pressed',i<0)};
+$('#cp').onclick=()=>copy(joinMsg($('#brand').value.trim(),K));
+const show=v=>{for(const k of['shop','join']){$('#v-'+k).hidden=k!==v;$('#t-'+k).setAttribute('aria-selected',k===v)}};
+$('#t-shop').onclick=()=>{show('shop');history.replaceState(null,'','#shop')};$('#t-join').onclick=()=>{show('join');history.replaceState(null,'','#join')};
+const h=()=>show(location.hash==='#join'?'join':'shop');h();addEventListener('hashchange',h);
+const dlg=$('#dlg'),vid=$('#vid');$('#film').onclick=()=>{dlg.showModal();vid.play().catch(()=>{})};$('#x').onclick=()=>dlg.close();dlg.onclose=()=>vid.pause();dlg.onclick=e=>{if(e.target===dlg)dlg.close()};
+}</script></body></html>

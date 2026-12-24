@@ -1,0 +1,21 @@
+:root{color-scheme:light;--ink:#2a1e45;--pink:#f28db5;--mint:#9edbc6;--lemon:#f9e27d;--lilac:#8a63b5;--sky:#9bd0ea;--red:#c9213b;--f:Inter,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{font:500 16px/1.5 var(--f);color:var(--ink);background:var(--pink)}
+a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+h1,h2,p{margin:0}img{display:block;width:100%;height:100%;object-fit:cover}
+#cloth{position:fixed;inset:0;width:100%;height:100%}
+.q{transform-box:view-box;transform-origin:0 0;transition:transform .55s cubic-bezier(.3,1.5,.5,1)}
+#cloth g>.q{transform-box:fill-box;transform-origin:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;font-weight:900;border-radius:0 24px 24px 24px;background:var(--ink);color:#fff;transition:border-radius .3s,transform .15s}
+.btn:hover{border-radius:24px 24px 24px 0}.btn:active{transform:scale(.97)}
+.btn.b{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2.5px var(--ink)}
+.btn.r{background:var(--red)}
+.logo{display:block;width:auto;object-fit:contain}.nb{display:inline-block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{min-height:38px;padding:0 13px;border-radius:19px;box-shadow:inset 0 0 0 2px var(--ink);font-weight:700;font-size:14px;background:#fff}.chips button[aria-pressed=true]{background:var(--ink);color:#fff}
+input{width:100%;min-height:46px;padding:0 14px;border:2.5px solid var(--ink);border-radius:0 14px 14px 14px;background:#fff;font-weight:700;font-size:16px}
+input::placeholder{color:#6d6484;opacity:1}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,90px);background:var(--ink);color:#fff;font-weight:700;padding:12px 20px;border-radius:0 20px 20px 20px;transition:transform .3s;z-index:99;pointer-events:none;max-width:90vw}
+.toast.on{transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

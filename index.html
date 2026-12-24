@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>風尚市集 官網選風格</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap">
+<style>
+:root{color-scheme:light;--k:#141218;--w:#fff;--f:Inter,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--c:#f9e27d;--t:#2a1e45}
+[data-s="1"]{--c:#f9e27d;--t:#2a1e45}[data-s="2"]{--c:#0a2bff;--t:#fff}[data-s="3"]{--c:#c62f2f;--t:#fff}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0;overflow:hidden}
+body{font:700 16px/1.4 var(--f);background:var(--k);color:var(--w)}
+button,a{font:inherit;color:inherit;border:0;background:none;padding:0;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid #fff;outline-offset:-5px}h1,h2,p{margin:0}
+/* 選風格 */
+.home{position:fixed;inset:0;display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.home header{display:flex;align-items:baseline;gap:18px;padding:clamp(12px,2.6vh,24px) clamp(14px,2vw,30px)}
+h1{font-weight:900;font-size:clamp(22px,4.4vh,40px);line-height:1.15}.home header p{font-size:15px}
+.cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;min-height:0}
+.cd{display:flex;flex-direction:column;min-height:0;background:var(--c);color:var(--t);transition:flex .4s}
+.cv{flex:1;min-height:0;overflow:hidden;display:block}.cv img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block;transition:transform .6s}.cv:hover img{transform:scale(1.035)}
+.in{padding:clamp(10px,2.2vh,20px) clamp(10px,1.3vw,20px);display:grid;gap:clamp(8px,1.6vh,14px)}
+.nm{display:flex;align-items:center;gap:12px}.nm i{font:900 clamp(34px,7vh,62px)/.9 Inter,sans-serif}.nm h2{font-size:clamp(18px,3.2vh,27px);font-weight:900;line-height:1.15}.nm p{font-size:14px;line-height:1.35}
+.go{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.go a,.pk{min-height:46px;display:grid;place-items:center;font-weight:900;background:var(--w);color:var(--k);white-space:nowrap}
+.go a:hover{background:var(--k);color:var(--w)}.nm .pk{margin-left:auto;flex:none;background:none;color:inherit;border:2.5px solid currentColor;padding:0 14px;min-height:44px;font-size:15px}
+.home footer{padding:8px clamp(14px,2vw,30px);font-size:12.5px;font-weight:500;display:flex;justify-content:space-between;gap:12px;color:#d9d5e2}
+/* 看內容 */
+.view{position:fixed;inset:0;display:none;grid-template:56px minmax(0,1fr)/minmax(0,1fr)}body.v .view{display:grid}body.v .home{display:none}
+.bar{display:flex;align-items:stretch;gap:14px;background:var(--k)}.bar>div{display:flex}.bar button,.bar a{display:grid;place-items:center;padding:0 20px;min-width:52px;font-weight:900;white-space:nowrap}
+.bar .on{background:var(--c);color:var(--t)}.bar .sp{flex:1}.bar .bk{background:#34303d}.bar svg{width:20px;height:20px;display:block}.n1{font-size:21px}
+.st{position:relative;background:#000;min-height:0}.st iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+.vs{position:absolute;inset:0;display:none;justify-content:center;align-items:center;gap:clamp(12px,3vw,48px);padding:clamp(8px,2.4vh,24px);background:#25222d}.st.f .vs{display:flex}.st.f iframe{display:none}
+.vs video{height:78%;aspect-ratio:9/16;max-width:31%;background:#000;object-fit:contain;transition:height .35s;cursor:pointer;opacity:.6}.vs video.on{height:100%;opacity:1}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:#fff;color:var(--k);font-weight:900;padding:14px 22px;transition:transform .3s;z-index:9;max-width:92vw;pointer-events:none}.toast.on{transform:translate(-50%,0)}
+@media(max-width:760px) and (orientation:portrait){.home header{display:block}.cs{grid-template:repeat(3,minmax(0,1fr))/minmax(0,1fr)}.in{padding:7px 8px 8px;gap:6px}.nm i{font-size:30px}.nm h2{font-size:17px}.nm p{display:none}.go a{min-height:40px}.nm .pk{min-height:36px}.home footer{font-size:12px}
+.view{grid-template-rows:46px minmax(0,1fr)}.bar{gap:5px}.bar>div{flex:1}.bar button,.bar a{padding:0 2px;min-width:0;flex:1}.bar .bk{flex:0 0 42px}.bar .tb{flex:1.7}.bar .sp,.bar .op{display:none}
+.vs video{display:none;max-width:100%}.vs video.on{display:block;max-height:100%}}
+@media(max-height:500px){.home header{padding:7px 12px}h1{font-size:19px}.home header p{font-size:13px}.nm i{font-size:28px}.nm h2{font-size:16px}.nm p{display:none}.in{padding:7px;gap:6px}.go a{min-height:36px;font-size:14px}.nm .pk{min-height:34px;padding:0 9px;font-size:14px}.home footer{padding:3px 12px;font-size:12px}
+.view{grid-template:minmax(0,1fr)/62px minmax(0,1fr)}.bar{flex-direction:column;gap:5px}.bar>div{flex-direction:column;flex:1}.bar button,.bar a{flex:1;padding:0;min-width:0;font-size:14px}.bar .bk{flex:0 0 38px}.bar .sp,.bar .op{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<main class="home"><header><h1>風尚市集官網，選一個風格</h1><p>點圖進去看，手機和電腦都可以</p></header><div class="cs" id="cs"></div><footer><span>預覽用。照片是往年檔期，影片角色為原創。</span><span>Bin Chang</span></footer></main>
+<section class="view"><nav class="bar"><button class="bk" id="bk" aria-label="回到三個風格"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3.4"><path d="M13 2 5 10l8 8"/></svg></button><div class="ss" id="ss"></div><div class="tb" id="tb"></div><span class="sp"></span><a class="op" id="op" target="_blank" rel="noopener">開新分頁</a><button class="op" id="pk">選這個</button></nav>
+<div class="st" id="st"><iframe id="fr" title="網站預覽" allow="clipboard-write; fullscreen"></iframe><div class="vs" id="vs"></div></div></section>
+<div class="toast" role="status"></div>
+<script>{
+const $=s=>document.querySelector(s),S=[['1','幾何桌布','實拍照片，熱鬧好讀'],['2','推擠大字','歐洲海報風，最搶眼'],['3','微縮市集','3D 小模型，可以走進去']],V=[['site','官網'],['track','追蹤頁'],['film','影片']];
+$('#cs').innerHTML=S.map(([n,t,d])=>`<article class="cd" data-s="${n}"><a class="cv" href="#${n}-site" aria-label="看風格 ${n} ${t}"><picture><source media="(orientation:portrait) and (max-width:760px)" srcset="w${n}.jpg"><img src="t${n}.jpg" alt="${t}的首頁畫面"></picture></a><div class="in"><div class="nm"><i>${n}</i><div><h2>${t}</h2><p>${d}</p></div><button class="pk" data-pk="${n}">選這個</button></div><div class="go">${V.map(v=>`<a href="#${n}-${v[0]}">${v[1]}</a>`).join('')}</div></div></article>`).join('');
+$('#ss').innerHTML=S.map(s=>`<button class="n1" data-n="${s[0]}" aria-label="風格 ${s[0]} ${s[1]}">${s[0]}</button>`).join('');
+$('#tb').innerHTML=V.map(v=>`<button data-v="${v[0]}">${v[1]}</button>`).join('');
+$('#vs').innerHTML=S.map(s=>`<video data-f="${s[0]}" src="s${s[0]}-film.mp4" poster="f${s[0]}.jpg" playsinline preload="none"></video>`).join('');
+let N='1',W='site',shown='';const fr=$('#fr'),vid=[...document.querySelectorAll('video')],file=()=>`s${N}-${W==='track'?'track':'index'}.html`;
+const mark=()=>{document.body.dataset.s=N;$('.view').dataset.s=N;document.querySelectorAll('.bar [data-n]').forEach(b=>b.classList.toggle('on',b.dataset.n===N));document.querySelectorAll('.bar [data-v]').forEach(b=>b.classList.toggle('on',b.dataset.v===W));$('#op').href=W==='film'?`s${N}-film.mp4`:file()};
+const load=u=>{if(shown!==u){shown=u;fr.contentWindow.location.replace(u)}};
+function route(){const m=location.hash.match(/^#([123])-(site|track|film)$/);document.body.classList.toggle('v',!!m);vid.forEach(v=>v.pause());if(!m){load('about:blank');return}
+ [,N,W]=m;mark();const f=W==='film';$('#st').classList.toggle('f',f);if(f){load('about:blank');vid.forEach(v=>{const on=v.dataset.f===N;v.classList.toggle('on',on);v.controls=on});const v=vid[N-1];v.currentTime=0;v.play().catch(()=>{})}else load(file())}
+/* 在預覽裡從官網點進追蹤頁時，上面的標籤跟著換 */
+fr.onload=()=>{let p='';try{p=fr.contentWindow.location.pathname}catch(e){return}const m=p.match(/s([123])-(index|track)\.html$/);if(!m||!document.body.classList.contains('v')||W==='film')return;shown=m[0];const w=m[2]==='track'?'track':'site';if(w!==W||m[1]!==N){N=m[1];W=w;history.replaceState(null,'',`#${N}-${W}`);mark()}};
+addEventListener('hashchange',route);
+$('#ss').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=`${b.dataset.n}-${W}`};$('#tb').onclick=e=>{const b=e.target.closest('button');if(b)location.hash=`${N}-${b.dataset.v}`};
+$('#vs').onclick=e=>{const v=e.target.closest('video');if(v&&v.dataset.f!==N)location.hash=`${v.dataset.f}-film`};$('#bk').onclick=()=>location.hash='';
+let T;const toast=t=>{const e=$('.toast');e.textContent=t;e.classList.add('on');clearTimeout(T);T=setTimeout(()=>e.classList.remove('on'),3200)};
+const pick=async n=>{const t=`風尚市集官網，我選 ${n}「${S[n-1][1]}」`;try{await navigator.clipboard.writeText(t);toast('已複製「我選 '+n+'」，貼到 LINE 傳給我們')}catch(e){toast(t)}};
+document.querySelectorAll('[data-pk]').forEach(b=>b.onclick=()=>pick(b.dataset.pk));$('#pk').onclick=()=>pick(N);
+route()}</script></body></html>

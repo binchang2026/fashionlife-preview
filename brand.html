@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><title>品牌合作｜風尚市集 Fashion Life</title>
+<meta name="description" content="想把作品帶進百貨？風尚市集和風尚選品的品牌合作說明，加 LINE @336zysyr 詢問。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&display=swap">
+<link rel="stylesheet" href="base.css">
+<style>#cloth{position:fixed}
+.panel{position:fixed;inset:clamp(10px,4vh,44px) clamp(10px,4vw,60px);max-width:980px;margin:auto;background:#fff;padding:clamp(14px,3.2vh,40px) clamp(16px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;gap:10px;border-radius:0 0 80px 0}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.top a{font-weight:900;text-decoration:underline;text-underline-offset:4px;padding:8px 0}.top img{height:64px;width:auto}.two{display:flex;align-items:center;gap:28px}
+h1{font-weight:900;font-size:clamp(28px,min(4.6vw,7.4vh),60px);line-height:1.12}.lead{font-weight:700;font-size:clamp(15px,2.4vh,20px)}
+.pt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.pt div{background:var(--k);padding:12px 12px 14px;border-radius:0 34px 0 0}.pt b{display:block;font-weight:900;font-size:clamp(17px,2.6vh,22px);line-height:1.2}.pt span{display:block;font-weight:700;font-size:14px;line-height:1.35;margin-top:4px}
+.ask{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px}.sm{font-weight:500;font-size:13.5px}.sm a{text-decoration:underline;text-underline-offset:3px;font-weight:700}
+@media(max-width:700px) and (orientation:portrait){.panel{inset:8px;border-radius:0 0 44px 0}.pt{grid-template-columns:repeat(2,minmax(0,1fr))}.ask{grid-template-columns:1fr 1fr}.ask input{grid-column:1/-1}.top img{height:52px}}
+@media(max-height:500px){.panel{inset:6px;padding:8px 16px;gap:5px;border-radius:0 0 40px 0}.top img{height:36px}.top a{padding:2px 0}h1{font-size:22px}.lead{font-size:13.5px}.pt{gap:5px}.pt div{padding:6px 9px 7px;border-radius:0 20px 0 0}.pt b{font-size:14.5px}.pt span{font-size:12.5px;line-height:1.3;margin-top:1px}input{min-height:38px}.btn{min-height:38px;padding:0 14px;font-size:14px}.sm{font-size:12.5px}}
+</style></head>
+<body>
+<svg id="cloth" aria-hidden="true"></svg>
+<main class="panel">
+ <div class="top"><a id="hm" href="home1.html">← 首頁</a><span class="two"><img src="logo-market.svg" alt="風尚市集"><img src="logo-select.svg" alt="風尚選品 Selects."></span></div>
+ <div><h1>品牌合作</h1><p class="lead">想把作品帶進百貨？期間限定和長期櫃位，都可以談。</p></div>
+ <div class="pt" id="pt"></div>
+ <div class="ask"><input id="brand" maxlength="30" aria-label="品牌名稱" placeholder="你的品牌叫什麼？"><button class="btn r" id="cp">複製訊息</button><a class="btn b" id="ln" target="_blank" rel="noopener">加 LINE</a></div>
+ <p class="sm">LINE <b id="lid"></b>，或寫信到 <a id="ml"></a>。地點、日期和費用每一檔不同，以當檔說明為準。</p>
+</main>
+<div class="toast" role="status"></div>
+<script src="data.js"></script>
+<script>{
+const $=s=>document.querySelector(s);
+$('#pt').innerHTML=[['專人銷售','櫃位人員幫忙介紹商品'],['不用裝潢','帶商品就能進百貨'],['百貨人流','逛街的人會經過'],['一起展出','和其他設計品牌做鄰居']].map((p,i)=>`<div style="--k:${PAL.m[[0,1,2,4][i]]}"><b>${p[0]}</b><span>${p[1]}</span></div>`).join('');
+$('#ln').href=LINE;$('#lid').textContent=LINE_ID;$('#ml').textContent=MAIL;$('#ml').href='mailto:'+MAIL;
+$('#cp').onclick=()=>copy(joinMsg($('#brand').value.trim()));
+$('#hm').href='home'+(/^[123]$/.test(new URLSearchParams(location.search).get('l'))?new URLSearchParams(location.search).get('l'):1)+'.html';const bg=()=>cloth($('#cloth'),innerWidth,innerHeight,Math.max(innerWidth/9,90),33,PAL.m);bg();addEventListener('resize',bg);
+}</script></body></html>
